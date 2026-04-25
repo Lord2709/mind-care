@@ -1,0 +1,107 @@
+{
+  "app": { "name": "MindGuardian", "tagline": "Your voice-first mental health companion" },
+  "nav": { "home": "Home", "voice": "Voice", "chat": "Chat", "monitor": "Monitor", "insights": "Insights", "mirror": "Mirror", "profile": "Profile" },
+  "common": { "save": "Save", "cancel": "Cancel", "continue": "Continue", "back": "Back", "next": "Next", "loading": "Loading…", "today": "Today", "thisWeek": "This week", "lastWeek": "Last week", "yes": "Yes", "no": "No" },
+  "home": {
+    "title": "Daily Mental Scorecard",
+    "subtitle": "How you are right now",
+    "mood": "Mood", "stress": "Stress", "energy": "Energy", "sleep": "Sleep",
+    "todaysInsight": "Today's insight",
+    "quickActions": "Quick actions",
+    "talkToAI": "Talk to AI", "logMood": "Log mood", "startBreathing": "Breathe", "viewWeek": "View week",
+    "smallWins": "Small wins this week",
+    "burnoutRisk": "Burnout risk",
+    "stateLabels": { "good": "good", "stressed": "stressed", "fatigued": "fatigued", "anxious": "anxious", "calm": "calm" }
+  },
+  "voice": {
+    "title": "Voice companion",
+    "tapToStart": "Tap to start", "listening": "Listening…", "speaking": "Speaking…", "thinking": "Thinking…",
+    "language": "Language",
+    "silentDistress": "I'm sensing some unspoken weight. I'm here.",
+    "sessionSummary": "Session summary",
+    "endSession": "End session"
+  },
+  "chat": {
+    "title": "Text chat",
+    "placeholder": "Share what's on your mind…",
+    "explainMood": "Explain my mood",
+    "whatNow": "What should I do right now?",
+    "send": "Send"
+  },
+  "monitor": {
+    "title": "Weekly behavioral dashboard",
+    "avgMood": "Avg mood", "highStressHrs": "High-stress hours", "sleepConsistency": "Sleep consistency", "recoverySpeed": "Recovery speed",
+    "vsLastWeek": "vs last week",
+    "weekly7day": "7-day mental state",
+    "burnoutTrajectory": "Burnout trajectory",
+    "voiceBiomarkers": "Voice biomarkers — this week vs baseline",
+    "heatmap": "Stress heatmap"
+  },
+  "insights": {
+    "title": "Pattern insights",
+    "triggers": "Top triggers",
+    "distortions": "Cognitive distortions (last 7 days)",
+    "emotionalArc": "Emotional arc",
+    "whatChanged": "What changed this week",
+    "futureSelf": "If this pattern continues for 7 more days…",
+    "scenarios": { "best": "Best case", "current": "Current trajectory", "worst": "Worst case" }
+  },
+  "mirror": {
+    "title": "Mental mirror",
+    "todaysReflection": "Today's reflection",
+    "sentiment": "Sentiment breakdown",
+    "emotionalReplay": "Emotional replay",
+    "copingStyle": "What's been working",
+    "progress": "14-day progress",
+    "streak": "Streak",
+    "achievements": "Achievements"
+  },
+  "profile": {
+    "title": "Profile & settings",
+    "language": "Language",
+    "personality": "AI personality",
+    "personalities": { "calm": "Calm Therapist", "direct": "Direct Coach", "gentle": "Gentle Friend" },
+    "notifications": "Notifications",
+    "checkInTime": "Daily check-in time",
+    "weeklyReportDay": "Weekly report day",
+    "privacy": "Privacy",
+    "deleteData": "Delete all my data",
+    "exportFhir": "Export FHIR bundle",
+    "whatStored": "What's stored?",
+    "escalation": "Escalation contacts",
+    "therapist": "Therapist", "emergencyContact": "Emergency contact",
+    "name": "Name", "phone": "Phone",
+    "recalibrate": "Recalibrate baseline",
+    "loadDemo": "Load demo data",
+    "darkMode": "Dark mode"
+  },
+  "onboarding": {
+    "welcome": "Welcome to MindGuardian",
+    "value": "A voice-first companion that listens for the patterns behind how you feel — gently, privately, and on your terms.",
+    "yourName": "What should I call you?",
+    "selectLanguage": "Choose your language",
+    "baseline": "How was this past week?",
+    "baselineHint": "I'll use this to learn your normal so I can spot drift early.",
+    "privacy": "Your privacy",
+    "privacyBody": "All your data lives on this device. No raw audio is ever stored — only anonymous voice patterns and your own words.",
+    "consent": "I understand and agree",
+    "personality": "Choose how I should sound",
+    "finish": "Finish setup",
+    "step": "Step {{current}} of {{total}}"
+  },
+  "escalation": {
+    "tier2": "You've had a tough stretch. Talking to someone you trust could really help.",
+    "tier3": "I'm here with you. If things feel overwhelming, please reach out to a real person.",
+    "crisis": "Crisis support",
+    "findTherapist": "Find a therapist"
+  },
+  "intervention": {
+    "breathing": "Breathing", "reframe": "Reframe", "grounding": "Grounding", "nudge": "Gentle nudge",
+    "boxBreathing": "Box breathing", "inhale": "Inhale", "hold": "Hold", "exhale": "Exhale",
+    "start": "Start", "complete": "Done", "skip": "Skip"
+  },
+  "drift": {
+    "alert": "Your {{metric}} has shifted {{pct}}% from your usual this week.",
+    "improving": "Improving", "stable": "Stable", "declining": "Declining", "critical": "Critical"
+  }
+}

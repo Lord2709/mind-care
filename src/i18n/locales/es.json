@@ -1,0 +1,46 @@
+{
+  "app": { "name": "MindGuardian", "tagline": "Tu compañero de salud mental por voz" },
+  "nav": { "home": "Inicio", "voice": "Voz", "chat": "Chat", "monitor": "Monitor", "insights": "Patrones", "mirror": "Espejo", "profile": "Perfil" },
+  "common": { "save": "Guardar", "cancel": "Cancelar", "continue": "Continuar", "back": "Atrás", "next": "Siguiente", "loading": "Cargando…", "today": "Hoy", "thisWeek": "Esta semana", "lastWeek": "Semana pasada", "yes": "Sí", "no": "No" },
+  "home": {
+    "title": "Resumen mental diario", "subtitle": "Cómo estás ahora",
+    "mood": "Ánimo", "stress": "Estrés", "energy": "Energía", "sleep": "Sueño",
+    "todaysInsight": "Reflexión de hoy",
+    "quickActions": "Acciones rápidas",
+    "talkToAI": "Hablar con IA", "logMood": "Registrar ánimo", "startBreathing": "Respirar", "viewWeek": "Ver semana",
+    "smallWins": "Pequeñas victorias",
+    "burnoutRisk": "Riesgo de agotamiento",
+    "stateLabels": { "good": "bien", "stressed": "estresado", "fatigued": "fatigado", "anxious": "ansioso", "calm": "calmado" }
+  },
+  "voice": {
+    "title": "Compañero de voz", "tapToStart": "Toca para empezar", "listening": "Escuchando…", "speaking": "Hablando…", "thinking": "Pensando…", "language": "Idioma",
+    "silentDistress": "Siento un peso no dicho. Estoy aquí.", "sessionSummary": "Resumen de sesión", "endSession": "Terminar"
+  },
+  "chat": { "title": "Chat de texto", "placeholder": "Comparte lo que piensas…", "explainMood": "Explica mi ánimo", "whatNow": "¿Qué hago ahora?", "send": "Enviar" },
+  "monitor": {
+    "title": "Panel semanal", "avgMood": "Ánimo medio", "highStressHrs": "Horas de alto estrés", "sleepConsistency": "Consistencia del sueño", "recoverySpeed": "Velocidad de recuperación",
+    "vsLastWeek": "vs semana pasada", "weekly7day": "Estado mental 7 días", "burnoutTrajectory": "Trayectoria", "voiceBiomarkers": "Biomarcadores de voz", "heatmap": "Mapa de calor"
+  },
+  "insights": {
+    "title": "Análisis de patrones", "triggers": "Detonantes", "distortions": "Distorsiones cognitivas", "emotionalArc": "Arco emocional", "whatChanged": "Qué cambió", "futureSelf": "Si esto sigue 7 días más…",
+    "scenarios": { "best": "Mejor caso", "current": "Trayectoria actual", "worst": "Peor caso" }
+  },
+  "mirror": { "title": "Espejo mental", "todaysReflection": "Reflexión de hoy", "sentiment": "Sentimiento", "emotionalReplay": "Repaso emocional", "copingStyle": "Lo que funciona", "progress": "Progreso 14 días", "streak": "Racha", "achievements": "Logros" },
+  "profile": {
+    "title": "Perfil", "language": "Idioma", "personality": "Personalidad de IA",
+    "personalities": { "calm": "Terapeuta calmado", "direct": "Coach directo", "gentle": "Amigo gentil" },
+    "notifications": "Notificaciones", "checkInTime": "Hora de check-in", "weeklyReportDay": "Día del reporte semanal",
+    "privacy": "Privacidad", "deleteData": "Borrar mis datos", "exportFhir": "Exportar FHIR", "whatStored": "¿Qué se guarda?",
+    "escalation": "Contactos de escalada", "therapist": "Terapeuta", "emergencyContact": "Contacto de emergencia",
+    "name": "Nombre", "phone": "Teléfono", "recalibrate": "Recalibrar línea base", "loadDemo": "Cargar datos demo", "darkMode": "Modo oscuro"
+  },
+  "onboarding": {
+    "welcome": "Bienvenido a MindGuardian", "value": "Un compañero de voz que detecta los patrones detrás de cómo te sientes.",
+    "yourName": "¿Cómo te llamas?", "selectLanguage": "Elige tu idioma", "baseline": "¿Cómo fue tu semana?", "baselineHint": "Aprenderé tu normal para detectar cambios.",
+    "privacy": "Tu privacidad", "privacyBody": "Todo se queda en este dispositivo. Nunca guardamos audio.", "consent": "Entiendo y acepto",
+    "personality": "Elige cómo debo sonar", "finish": "Terminar", "step": "Paso {{current}} de {{total}}"
+  },
+  "escalation": { "tier2": "Has tenido una semana difícil. Hablar con alguien podría ayudar.", "tier3": "Estoy aquí contigo. Si te sientes abrumado, busca a alguien real.", "crisis": "Apoyo en crisis", "findTherapist": "Buscar terapeuta" },
+  "intervention": { "breathing": "Respirar", "reframe": "Reformular", "grounding": "Anclaje", "nudge": "Recordatorio", "boxBreathing": "Respiración en caja", "inhale": "Inhala", "hold": "Mantén", "exhale": "Exhala", "start": "Iniciar", "complete": "Hecho", "skip": "Saltar" },
+  "drift": { "alert": "Tu {{metric}} cambió {{pct}}% esta semana.", "improving": "Mejorando", "stable": "Estable", "declining": "Bajando", "critical": "Crítico" }
+}
